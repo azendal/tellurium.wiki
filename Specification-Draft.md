@@ -38,6 +38,8 @@ The way the framework informs about the results of the executed tests.
 
 ### Features of a test
 
+Every test is independent from the rest of the system and even from the other tests.
+
 - Asynchronous
 - setup its own objects
 - only read data
@@ -48,6 +50,8 @@ The way the framework informs about the results of the executed tests.
 - assertions
 - clean all data
 - notify completion
+
+Tellurium will automatically report once all of the test are completed using the configured reporter.
 
 ### Structuring a test.
 
