@@ -36,12 +36,25 @@ The specification of the system behavior.
 
 The way the framework informs about the results of the executed tests.
 
+### Features of a test
+
+- Asynchronous
+- setup its own objects
+- only read data
+- any change must
+  - setup its own data
+  - data must be unique
+  - data must not read from other specs
+- assertions
+- clean all data
+- notify completion
+
 ### Structuring a test.
 
 ```
-Te.Suite
-  Te.Description
-    Te.Specification
+Te.Suite (Tested system)
+  Te.Description (system aspect)
+    Te.Specification (expectation)
     ...
     Te.Specification
   ...
