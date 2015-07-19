@@ -35,3 +35,18 @@ The specification of the system behavior.
 ### Te.Reporter
 
 The way the framework informs about the results of the executed tests.
+
+### Structuring a test.
+
+```
+Te.Suite
+  Te.Description
+    Te.Specification
+    ...
+    Te.Specification
+  ...
+  Te.Description
+    Te.Specification
+    ...
+    Te.Specification
+```
