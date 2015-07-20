@@ -128,7 +128,7 @@ currying functions to accomplish flow execution patterns.
 
 1. let factory to be a new function(code:Function):Suite
   1. let suite to be a new Tellurium.Suite with description and code
-  1. set suite.paret to Tellurium
+  1. set suite.parent to Tellurium
   1. call Tellurium.children.push with suite
   1. return suite
 1. return suite
