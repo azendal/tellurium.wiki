@@ -67,3 +67,22 @@ Te.Suite (Tested system)
     ...
     Te.Specification
 ```
+
+### Code Organization
+
+```
+Tellurium
+  Assertion
+  Context
+  Description
+  Executable
+  Reporter
+   Console
+   Firebug
+  Specification
+  Spy
+  SpyFactory
+  Stub
+  StubFactory
+  Suite
+```
