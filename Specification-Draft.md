@@ -151,3 +151,5 @@ currying functions to accomplish flow execution patterns.
 ### Tellurium.completed
 
 1. set this.isCompleted to true
+
+Far all the new guys around here, you will see the promise pattern around here, it was not famous when this thing was created, but the implementation works, so probably time to change this to a more sophisticated construct.
