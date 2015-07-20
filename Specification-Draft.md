@@ -118,3 +118,36 @@ v Execution    [suite]
                         |- [specification]
                         \- [specification]
 ```
+
+## Technical Specification
+
+Allmost all api methods on Tellurium create a fluent api that rely on
+currying functions to accomplish flow execution patterns.
+
+### Tellurium.suite(description):Function
+
+1. let factory to be a new function(code:Function):Suite
+  1. let suite to be a new Tellurium.Suite with description and code
+  1. set suite.paret to Tellurium
+  1. call Tellurium.children.push with suite
+  1. return suite
+1. return suite
+
+
+### Tellurium.run(ids):Tellurium
+
+1. set this completedChildren to be an empty array
+1. for every child on children
+  1. call child.run
+
+
+### Tellurium.childCompleted(child)
+
+1. call this completedChildren push with child
+1. if completedChildren length equals children
+  1. report
+
+
+### Tellurium.completed
+
+1. set this.isCompleted to true
