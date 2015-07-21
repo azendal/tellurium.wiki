@@ -107,7 +107,7 @@ v Execution    [suite]
                 \- [description]
 ```
 
-Every level must be completed to consider that the partnt is completed and reporter will only trigger once the entire suite is completed. But there are other tools on the framework that require variations of the execution flow. (Setup, Teardown), (BeforeEach, afterEach)
+Every level must be completed to consider that the parent is completed and reporter will only trigger once the entire suite is completed. But there are other tools on the framework that require variations of the execution flow. (Setup, Teardown), (BeforeEach, afterEach)
 
 ```
 v Execution    [suite]
