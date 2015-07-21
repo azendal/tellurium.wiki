@@ -97,7 +97,7 @@ Tellurium
  --> [Report]
 ```
 
-As you can see specifications started running at the same time. This means that conceptually are running at the same time, or not, but that is not the point the point is that they run in async mode. All specifications get dispatched at the same time so the code is considering all the nuances this create.
+As you can see specifications started running at the same time. This means that conceptually are running at the same time, or not, but that is not the point the point is that they run in async mode. All specifications get dispatched at the same time so the code is considering all the nuances this creates.
 
 ```
 v Execution    [suite]
