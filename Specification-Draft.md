@@ -12,7 +12,7 @@ Going back to the basics of testing and creating a new framework that enforces t
 
 ## Solution proposal
 
-A new testing framework based on the book "X Unit Test Patterns" should be a good foundation because it would save us from creating a new semantics on the testing and we would have a good set of documentation the solution.
+A new testing framework based on the book "X Unit Test Patterns" should be a good foundation because it would save us from creating a new semantics on the testing and we would have a good set of documentation for the solution.
 
 ## Functional Specification
 
