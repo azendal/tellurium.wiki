@@ -42,12 +42,48 @@ There is one last thing to note here, contexts can have other contexts so it beh
 ## Functional Specification
 
 ### init
+
+- description: a string to describe what is the context about
+- code: a function that holds the execution code for the context
+
+Initializes the object properties
+
 ### appendChild
+
+- child: a context of any kind, could be description or specification
+
+provides a way to add a child
+
 ### setParent
+
+- parent: a Suite or a description
+
+Sets who is the node holding this one and also serves to notify about updates
+
 ### setup
+
+- code: a function reference
+
+its a method allocation function to store a function that will be executed once before execution starts. Also serves as a factory for Executable objects
+
 ### tearDown
+
+- code: a function reference
+
+its a method allocation function to store a function that will be executed after all children executions completed. Also servers as a factory for Executable objects
+
 ### describe
+
+- description: a string that describes the child description
+
+Generally is to give more specialization to a group of tests. This method serves as a Description factory and returns a function that when executed completes the partial application of the Description arguments.
+
 ### specify
+
+- description: a string that describes the specification
+
+This is the actual test container, so this method serves as a factory for a Specification object that returns a function that receives the code that applies the partial arguments to the Specification.
+
 ### beforeEach
 ### afterEach
 ### run
