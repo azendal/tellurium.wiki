@@ -85,9 +85,21 @@ Generally is to give more specialization to a group of tests. This method serves
 This is the actual test container, so this method serves as a factory for a Specification object that returns a function that receives the code that applies the partial arguments to the Specification.
 
 ### beforeEach
+
+- code: a reference to a function with the code to run
+
 ### afterEach
+
+- code: a reference to a function with the code to run
+
 ### run
+
+Run the context code
+
 ### runBeforeEach
+
+
+
 ### runAfterEach
 ### childCompleted
 ### completed
